@@ -1,0 +1,10 @@
+# Derlenmis dosyalar
+*.exe
+*.o
+
+# Dev-C++ dosyalari
+*.layout
+Makefile.win
+
+# Program calisinca olusan veri dosyasi
+banka_verileri.dat
